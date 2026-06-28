@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <!-- Slide Show -->
+     <section>
+  <img class="mySlides" src="istockphoto-1438084253-612x612.jpg" style="height:500px; width:1340px;">
+  <img class="mySlides" src="kodaikanal-1292131_960_720.jpg" style="height:500px; width:1340px;">
+  <img class="mySlides" src="istockphoto-531386265-1024x1024.jpg" style="height:500px; width:1340px;">
+</section>
+
+<script>
+// Automatic Slideshow - change image every 3 seconds
+var myIndex = 0;
+carousel();
+
+function carousel() {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  myIndex++;
+  if (myIndex > x.length) {myIndex = 1}
+  x[myIndex-1].style.display = "block";
+  setTimeout(carousel, 3000);
+}
+</script>
+
+  </body>
+</html>
